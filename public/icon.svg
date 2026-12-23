@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="مُعِدّ المراسلات">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f6b57" />
+      <stop offset="100%" stop-color="#0a4a3c" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="196" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="6" />
+  <rect x="148" y="122" width="216" height="268" rx="22" fill="#fafcfb" />
+  <rect x="226" y="154" width="60" height="18" rx="9" fill="#d4af5f" />
+  <rect x="190" y="200" width="132" height="14" rx="7" fill="#0f6b57" fill-opacity="0.9" />
+  <rect x="210" y="236" width="112" height="12" rx="6" fill="#0f6b57" fill-opacity="0.72" />
+  <rect x="196" y="268" width="126" height="12" rx="6" fill="#0f6b57" fill-opacity="0.72" />
+  <rect x="220" y="300" width="102" height="12" rx="6" fill="#0f6b57" fill-opacity="0.72" />
+  <circle cx="198" cy="346" r="18" fill="#d4af5f" />
+</svg>

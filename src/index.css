@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --font-ui: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+    --font-paper: "Sakkal Majalla", "Amiri", "Traditional Arabic", serif;
+    --font-heading: "PT Bold Heading", "Amiri", serif;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    font-family: var(--font-ui);
+    -webkit-font-smoothing: antialiased;
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+}
+
+.paper-sheet {
+  font-family: var(--font-paper);
+  font-size: 18px;
+  line-height: 2;
+  overflow-wrap: anywhere;
+}
+
+.paper-heading {
+  font-family: var(--font-heading);
+  font-weight: 700;
+}
+
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom, 0px));
+}
+
+.mb-safe-nav {
+  padding-bottom: calc(5rem + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 1024px) {
+  .mb-safe-nav {
+    padding-bottom: 2rem;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 14mm 16mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111111 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  .print-hide {
+    display: none !important;
+  }
+
+  .print-only-container {
+    display: block !important;
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+  }
+
+  .paper-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "مُعِدّ المراسلات",
+  "description": "تطبيق عربي لإعداد الخطابات والمراسلات الرسمية مع معاينة على ورقة، وأرشيف محلي للرسائل والملفات، وتصدير ملف Word، ومساعد ذكي للتدقيق وتحسين العبارات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
